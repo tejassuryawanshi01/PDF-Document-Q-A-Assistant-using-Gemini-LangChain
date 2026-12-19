@@ -1,0 +1,19 @@
+# Environment variables (Keeps your GEMINI_API_KEY safe)
+.env
+
+# Local persistent database and chat logs
+faiss_index/
+chat_history.json
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+conda_venv/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
