@@ -17,3 +17,5 @@ conda_venv/
 # IDE settings
 .vscode/
 .idea/
+
+echo saved_faiss_indexes/ >> .gitignore
