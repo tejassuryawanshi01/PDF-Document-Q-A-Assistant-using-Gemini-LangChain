@@ -14,7 +14,7 @@ An interactive Retrieval-Augmented Generation (RAG) web application built with *
 
 - **Frontend:** Streamlit
 - **Orchestration:** LangChain
-- **LLM & Embeddings:** Google Gemini (`gemini-3.5-flash-lite` & `gemini-embedding-001`)
+- **LLM & Embeddings:** Google Gemini (`gemini3.5-flash-lite` & `"sentence-transformers/all-MiniLM-L6-v2"`)
 - **Vector Store:** FAISS (CPU)
 - **Data Validation:** Pydantic
 
